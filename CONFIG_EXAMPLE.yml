@@ -1,0 +1,54 @@
+# ElysiumExecutive Moderation Plugin - Configuration File
+# ==================================================================
+
+# MongoDB Database Connection Settings
+# ==================================================================
+database:
+  # MongoDB Host Address
+  host: localhost
+
+  # MongoDB Port (default: 27017)
+  port: 27017
+
+  # Database Name
+  database_name: elysium
+
+  # Authentication Username (leave empty if not using auth)
+  username: ""
+
+  # Authentication Password (leave empty if not using auth)
+  password: ""
+
+  # Enable authentication
+  use_auth: false
+
+
+# Moderation Settings
+# ==================================================================
+moderation:
+  # Ban duration in minutes (0 = permanent ban)
+  default_ban_duration: 0
+
+  # Temporary ban duration in days
+  tempban_duration: 7
+
+  # Maximum number of warnings before automatic ban
+  max_warnings: 3
+
+  # Whether to log all punishments to console
+  log_to_console: true
+
+
+# Messages Sent to Players
+# ==================================================================
+messages:
+  ban: "You have been permanently banned from this network."
+
+  tempban: "You have been temporarily banned from this network for {duration} days."
+
+  warn: "You have received a warning. {current}/{max} warnings."
+
+  unban: "Your ban has been lifted. You can now rejoin the network."
+
+  command_error: "An error occurred while executing the command."
+

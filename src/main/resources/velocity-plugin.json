@@ -1,0 +1,10 @@
+{
+  "name": "ElysiumExecutive",
+  "id": "elysiumexecutive",
+  "description": "Professional moderation plugin with MongoDB integration for Velocity Proxy",
+  "version": "1.0-SNAPSHOT",
+  "author": "Satsuya",
+  "source": "https://github.com/satsuya/ElysiumExecutive",
+  "url": "https://github.com/satsuya/ElysiumExecutive"
+}
+
