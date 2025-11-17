@@ -4,7 +4,7 @@
 database:
   # Option 1: Use MongoDB URI (recommended for authentication)
   # Format: mongodb://username:password@host:port/database?authSource=admin
-  uri: "mongodb://elyo:PASSWORD@5.9.148.84:19050/elysium?authSource=admin"
+  uri: ""
 
   # Option 2: Use host/port configuration (if uri is empty)
   host: localhost
